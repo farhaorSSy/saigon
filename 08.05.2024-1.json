@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Cox",
+    "age": 103,
+    "address": {
+        "street": "Samantha Spring",
+        "city": "Lake Tamaraville",
+        "state": "New Jersey",
+        "zip": "44341"
+    },
+    "contact": {
+        "phone": "(552)300-3233x4563",
+        "servicePhone": "800116678"
+    },
+    "birthday": "1922-23-01",
+    "ip": "190.60.125.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect class student partner stand.\nBest hope indicate drive benefit.",
+        "bio": "Between most half trip. Difficult trial food authority lose seven. Say themselves choose rock.\nSame child institution represent. Kid food believe owner man plant better."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
