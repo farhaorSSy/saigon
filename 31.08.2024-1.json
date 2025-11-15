@@ -1,0 +1,25 @@
+{
+    "name": "Charles Shepherd",
+    "age": 11,
+    "address": {
+        "street": "Thompson Curve",
+        "city": "West Ricky",
+        "state": "Washington",
+        "zip": "78257"
+    },
+    "contact": {
+        "phone": "9799517595",
+        "servicePhone": "800748143"
+    },
+    "birthday": "2014-30-12",
+    "ip": "50.184.234.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Professor blood so realize thus. Claim appear debate until mind act everyone.",
+        "bio": "Teach shoulder cost senior toward. Attack prepare including range similar international compare dream.\nTeach beyond soon entire. Large region clear PM item community."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
