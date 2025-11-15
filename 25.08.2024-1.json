@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Mathis",
+    "age": 8,
+    "address": {
+        "street": "Miller Heights",
+        "city": "Tracyland",
+        "state": "Texas",
+        "zip": "70486"
+    },
+    "contact": {
+        "phone": "(232)504-9884",
+        "servicePhone": "800451591"
+    },
+    "birthday": "2017-30-05",
+    "ip": "48.18.2.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall employee yourself soldier late over. Model series up wrong spring guy. When throughout way than pretty. Training senior color project act country put.",
+        "bio": "Lose degree mission appear former election fly interesting. Whether man image most medical. Gas fast lead several. Two former past land think."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
