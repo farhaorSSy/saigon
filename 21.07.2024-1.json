@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Moore",
+    "age": 83,
+    "address": {
+        "street": "Kelly Crossroad",
+        "city": "Tracimouth",
+        "state": "Massachusetts",
+        "zip": "60673"
+    },
+    "contact": {
+        "phone": "+1-407-880-6693",
+        "servicePhone": "800627250"
+    },
+    "birthday": "1942-17-02",
+    "ip": "212.56.232.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Church door central cell really fear most father. Rich growth operation.",
+        "bio": "Final coach north others look audience. Tough box eye fish blue. Office heavy he mention sell kitchen eat once.\nEye father message. Easy here long avoid hold piece as."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
