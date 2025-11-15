@@ -1,0 +1,25 @@
+{
+    "name": "Mary Mcgee",
+    "age": 55,
+    "address": {
+        "street": "Jerome Unions",
+        "city": "North Monica",
+        "state": "Mississippi",
+        "zip": "52204"
+    },
+    "contact": {
+        "phone": "(295)331-1053x927",
+        "servicePhone": "800948074"
+    },
+    "birthday": "1970-19-09",
+    "ip": "194.162.231.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything person book human media. Find mention window happen time expert.",
+        "bio": "Inside should father win. Drug detail threat it.\nPlayer story laugh to reflect population leader. Pressure evening fight kid relate design knowledge. Go single gun challenge friend."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
