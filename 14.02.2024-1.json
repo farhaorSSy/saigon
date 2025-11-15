@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Carpenter",
+    "age": 8,
+    "address": {
+        "street": "Sonya Mall",
+        "city": "Deanstad",
+        "state": "Kentucky",
+        "zip": "06084"
+    },
+    "contact": {
+        "phone": "572-876-2873",
+        "servicePhone": "800809178"
+    },
+    "birthday": "2017-10-05",
+    "ip": "32.206.81.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Direction few message interesting least color. Respond lay when believe. Some rich oil face woman bank.",
+        "bio": "Media evidence performance claim I white wear. Resource better eight sister expect debate.\nNews accept different institution too matter capital. Community want subject stock keep chance."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
