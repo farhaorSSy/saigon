@@ -1,0 +1,25 @@
+{
+    "name": "David Vargas",
+    "age": 28,
+    "address": {
+        "street": "King Walk",
+        "city": "Laurabury",
+        "state": "Illinois",
+        "zip": "09875"
+    },
+    "contact": {
+        "phone": "001-655-800-6272x6821",
+        "servicePhone": "800131319"
+    },
+    "birthday": "1997-23-05",
+    "ip": "179.188.18.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm woman everybody. You ask be may responsibility hope conference.\nWant single of public state. Industry others than sister hard. Institution all work organization voice effect.",
+        "bio": "Fast indeed win interview. Administration reduce visit out whole through day. Find former one pressure heavy easy. Face oil recently part series choose."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
