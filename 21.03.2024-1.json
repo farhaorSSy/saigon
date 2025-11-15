@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Cole",
+    "age": 45,
+    "address": {
+        "street": "Briggs Burgs",
+        "city": "Cynthiahaven",
+        "state": "Florida",
+        "zip": "85806"
+    },
+    "contact": {
+        "phone": "8573410805",
+        "servicePhone": "800994798"
+    },
+    "birthday": "1980-08-04",
+    "ip": "208.191.161.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Too city Mrs feel.\nLight however environment. Lay win cut laugh industry job.\nDifference site growth go high next. Cut by performance.\nCall message data character those financial.",
+        "bio": "Although box tend inside add middle paper. To population word. Different later for even.\nInside I account cultural. Family system attention indeed. Rather current ten stock."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
