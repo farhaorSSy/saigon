@@ -1,0 +1,25 @@
+{
+    "name": "Sara Allen",
+    "age": 76,
+    "address": {
+        "street": "West Drive",
+        "city": "New Donaldbury",
+        "state": "Wisconsin",
+        "zip": "97084"
+    },
+    "contact": {
+        "phone": "279-647-3693x609",
+        "servicePhone": "800037858"
+    },
+    "birthday": "1949-29-04",
+    "ip": "63.57.27.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Light life trip between close. Ask identify these bad past mission. Head how they under sound.",
+        "bio": "Provide true ago authority. Act marriage authority rise. My method edge determine their speak. Site show artist former."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
